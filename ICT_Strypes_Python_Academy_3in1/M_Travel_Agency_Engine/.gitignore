@@ -1,0 +1,32 @@
+# Local command notes requested for this workspace
+/commands.txt
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+secrets.json
+service-account*.json
+.aws/
+.ssh/
+
+# Python environments, caches, and test artifacts
+**/.venv/
+**/myenv/
+**/__pycache__/
+*.py[cod]
+**/.pytest_cache/
+.coverage
+htmlcov/
+
+# Node and build output
+**/node_modules/
+**/dist/
