@@ -1,0 +1,11 @@
+.venv/
+myenv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+commands.local.txt
+*.sqlite3
+.pytest_cache/
+*.joblib
